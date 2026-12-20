@@ -197,3 +197,4 @@
 {"line":"UPSTREAM-WATCH openai/codex#16045 reply 2026-12-12 by=jameshilliard at=19:26:04Z","id":"openai/codex#16045","event":"reply","date":"2026-12-12","fields":{"by":"jameshilliard","at":"19:26:04Z"},"recordedAt":"2026-12-13T14:21:18Z"}
 {"line":"UPSTREAM-WATCH openai/codex#19425 stale 2026-09-16","id":"openai/codex#19425","event":"stale","date":"2026-09-16","fields":{},"recordedAt":"2026-12-15T14:24:31Z"}
 {"line":"UPSTREAM-WATCH ruvnet/ruflo#3163 released 2026-11-19 version=3.79.0 pr=5049 branch=upstream/ruvnet-ruflo-3163","id":"ruvnet/ruflo#3163","event":"released","date":"2026-11-19","fields":{"version":"3.79.0","pr":5049,"branch":"upstream/ruvnet-ruflo-3163"},"recordedAt":"2026-12-19T14:18:50Z"}
+{"line":"UPSTREAM-WATCH anthropics/claude-code#83953 closed 2026-12-19 reason=not_planned","id":"anthropics/claude-code#83953","event":"closed","date":"2026-12-19","fields":{"reason":"not_planned"},"recordedAt":"2026-12-20T14:21:10Z"}
