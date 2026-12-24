@@ -199,3 +199,5 @@
 {"line":"UPSTREAM-WATCH ruvnet/ruflo#3163 released 2026-11-19 version=3.79.0 pr=5049 branch=upstream/ruvnet-ruflo-3163","id":"ruvnet/ruflo#3163","event":"released","date":"2026-11-19","fields":{"version":"3.79.0","pr":5049,"branch":"upstream/ruvnet-ruflo-3163"},"recordedAt":"2026-12-19T14:18:50Z"}
 {"line":"UPSTREAM-WATCH anthropics/claude-code#83953 closed 2026-12-19 reason=not_planned","id":"anthropics/claude-code#83953","event":"closed","date":"2026-12-19","fields":{"reason":"not_planned"},"recordedAt":"2026-12-20T14:21:10Z"}
 {"line":"UPSTREAM-WATCH ruvnet/ruflo#2935 released 2026-11-22 version=3.80.1 pr=5064 branch=upstream/ruvnet-ruflo-2935","id":"ruvnet/ruflo#2935","event":"released","date":"2026-11-22","fields":{"version":"3.80.1","pr":5064,"branch":"upstream/ruvnet-ruflo-2935"},"recordedAt":"2026-12-21T14:19:58Z"}
+{"line":"UPSTREAM-WATCH ruvnet/ruflo#3418 stale 2026-09-24","id":"ruvnet/ruflo#3418","event":"stale","date":"2026-09-24","fields":{},"recordedAt":"2026-12-24T14:19:09Z"}
+{"line":"UPSTREAM-WATCH ruvnet/ruflo#3419 stale 2026-09-24","id":"ruvnet/ruflo#3419","event":"stale","date":"2026-09-24","fields":{},"recordedAt":"2026-12-24T14:19:09Z"}
