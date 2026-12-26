@@ -201,3 +201,7 @@
 {"line":"UPSTREAM-WATCH ruvnet/ruflo#2935 released 2026-11-22 version=3.80.1 pr=5064 branch=upstream/ruvnet-ruflo-2935","id":"ruvnet/ruflo#2935","event":"released","date":"2026-11-22","fields":{"version":"3.80.1","pr":5064,"branch":"upstream/ruvnet-ruflo-2935"},"recordedAt":"2026-12-21T14:19:58Z"}
 {"line":"UPSTREAM-WATCH ruvnet/ruflo#3418 stale 2026-09-24","id":"ruvnet/ruflo#3418","event":"stale","date":"2026-09-24","fields":{},"recordedAt":"2026-12-24T14:19:09Z"}
 {"line":"UPSTREAM-WATCH ruvnet/ruflo#3419 stale 2026-09-24","id":"ruvnet/ruflo#3419","event":"stale","date":"2026-09-24","fields":{},"recordedAt":"2026-12-24T14:19:09Z"}
+{"line":"UPSTREAM-WATCH ruvnet/agentdb#26 stale 2026-09-26","id":"ruvnet/agentdb#26","event":"stale","date":"2026-09-26","fields":{},"recordedAt":"2026-12-26T14:18:39Z"}
+{"line":"UPSTREAM-WATCH ruvnet/agentdb#27 stale 2026-09-26","id":"ruvnet/agentdb#27","event":"stale","date":"2026-09-26","fields":{},"recordedAt":"2026-12-26T14:18:39Z"}
+{"line":"UPSTREAM-WATCH ruvnet/agentdb#28 stale 2026-09-26","id":"ruvnet/agentdb#28","event":"stale","date":"2026-09-26","fields":{},"recordedAt":"2026-12-26T14:18:39Z"}
+{"line":"UPSTREAM-WATCH ruvnet/RuVector#1026 stale 2026-09-26","id":"ruvnet/RuVector#1026","event":"stale","date":"2026-09-26","fields":{},"recordedAt":"2026-12-26T14:18:39Z"}
