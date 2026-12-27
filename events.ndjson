@@ -205,3 +205,4 @@
 {"line":"UPSTREAM-WATCH ruvnet/agentdb#27 stale 2026-09-26","id":"ruvnet/agentdb#27","event":"stale","date":"2026-09-26","fields":{},"recordedAt":"2026-12-26T14:18:39Z"}
 {"line":"UPSTREAM-WATCH ruvnet/agentdb#28 stale 2026-09-26","id":"ruvnet/agentdb#28","event":"stale","date":"2026-09-26","fields":{},"recordedAt":"2026-12-26T14:18:39Z"}
 {"line":"UPSTREAM-WATCH ruvnet/RuVector#1026 stale 2026-09-26","id":"ruvnet/RuVector#1026","event":"stale","date":"2026-09-26","fields":{},"recordedAt":"2026-12-26T14:18:39Z"}
+{"line":"UPSTREAM-WATCH ruvnet/ruflo#2885 stale 2026-09-28","id":"ruvnet/ruflo#2885","event":"stale","date":"2026-09-28","fields":{},"recordedAt":"2026-12-27T14:18:55Z"}
